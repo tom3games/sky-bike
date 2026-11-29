@@ -231,3 +231,7 @@ body:has(#result:not([hidden])) #hud,body:has(#result:not([hidden])) #touch{disp
 .tm-adlift #result #tmSupport{margin-top:8px!important}
 .tm-adlift #result #tmHome,.tm-adlift #result #tmFollow{margin-top:4px!important}
 .tm-adlift #result .tk-btns .go2.xsq{padding:0}
+
+.t-menu .startRow{display:flex;align-items:center;gap:14px}
+.qbtn{flex:0 0 44px;width:44px;height:44px;border-radius:50%;border:2px solid rgba(226,220,205,.5);color:var(--bone);display:flex;align-items:center;justify-content:center;padding:0}
+.qbtn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
