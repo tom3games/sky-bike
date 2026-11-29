@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- v42 文字のフォントは準備完了の後に読む（それまでは端末の字。届いたら差し替わる） -->
 <script>(function(){var t0=Date.now();function add(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap';document.head.appendChild(l)}(function w(){if(window.__skyReady||Date.now()-t0>8000)add();else setTimeout(w,150)})()})()</script>
-<link rel="stylesheet" href="style.css?v=79">
+<link rel="stylesheet" href="style.css?v=81">
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
 <link rel="preload" as="image" href="assets/credits/tomo.webp" type="image/webp">
 </head>
@@ -116,10 +116,9 @@
     <div class="tk-row tk-item" id="rItem" hidden><span data-t="items">持ち物</span><b><img id="rItemImg" alt=""><span id="rItemTxt"></span></b></div>
     <div class="stamp" id="rMedal">金</div>
     <div class="tk-btns">
-      <button id="rRetry" class="go" data-t="retry">もう一回</button>
+      <div class="rr"><button id="rRetry" class="go" data-t="retry">もう一回</button><a id="rShare" class="go2 xsq" target="_blank" rel="noopener" aria-label="Xでポスト"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></a></div>
       <button id="rNext" class="go2" data-t="next">登る</button>
-      <a id="rShare" class="go2" target="_blank" rel="noopener"><span data-t="share">Xでポスト</span></a>
-      <button id="rMenu" class="link" data-t="menu">メニュー</button>
+      <button id="rMenu" class="homeIcon" aria-label="タイトルへ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h12V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     </div>
   </div>
 </section>
@@ -162,7 +161,7 @@
 <script src="js/sfx.js?v=78"></script>
 <script src="support.js?v=5" data-ja="ガソリン代" data-en="a tank of gas" data-follow="ktomo_dev" defer></script>
 <!-- v42 公開は dist/game.js（js/ と three を 1 ファイルにまとめた物。node tools/build.mjs）。?src=1 で js/ のまま動かす -->
-<link rel="modulepreload" href="dist/game.js?v=78">
-<script type="module">if (/[?&]src=1/.test(location.search)) import('./js/game.js?v=78'); else import('./dist/game.js?v=78')</script>
+<link rel="modulepreload" href="dist/game.js?v=79">
+<script type="module">if (/[?&]src=1/.test(location.search)) import('./js/game.js?v=79'); else import('./dist/game.js?v=79')</script>
 </body>
 </html>

@@ -204,6 +204,13 @@ html[lang=en] .stamp{font-size:15px}
 #result .tk-btns .link{padding:10px 2px 4px 20px;font-size:13px;letter-spacing:.2em;color:var(--ash)}
 #result #tmSupport{margin:14px 0 0 18px!important;align-self:flex-start!important;border-radius:0!important;border:none!important;border-bottom:1px solid rgba(232,194,106,.7)!important;padding:4px 2px!important;min-height:0!important;background:none!important;font-family:var(--min)!important;letter-spacing:.1em!important}
 #result #tmHome,#result #tmFollow{margin:8px 0 0 18px!important;align-self:flex-start!important;padding:2px!important;border-radius:0!important;background:none!important;font-family:var(--min)!important;color:var(--ash)!important;letter-spacing:.08em!important}
+#result .rr{display:flex;align-items:stretch;gap:10px}
+#result .tk-btns .go2.xsq{flex:none;width:56px;padding:0;justify-content:center;align-items:center;border:1px solid rgba(226,220,205,.3)}
+#result .xsq svg{width:22px;height:22px}
+#result .xsq[hidden]{display:none!important}
+#result .homeIcon{position:fixed;top:max(10px,env(safe-area-inset-top));right:10px;width:44px;height:44px;display:grid;place-items:center;color:var(--ash);border:1px solid rgba(226,220,205,.2);background:rgba(13,14,12,.35);z-index:31}
+#result .homeIcon svg{width:24px;height:24px}
+#result .homeIcon:hover,#result .homeIcon:focus-visible{color:var(--bone);outline:none}
 #result .tk-item b{display:flex;align-items:center;gap:8px}
 body:has(#result:not([hidden])) #keysMini,body:has(#result:not([hidden])) #tut,body:has(#result:not([hidden])) .alt{display:none!important}
 @media (max-width:600px){#result{justify-content:flex-start;padding-top:max(44px,env(safe-area-inset-top));background:linear-gradient(180deg,rgba(8,11,11,.86),rgba(8,11,11,.7) 60%,rgba(8,11,11,.55))}#result .tk-title{margin-bottom:18px}}
@@ -223,3 +230,4 @@ body:has(#result:not([hidden])) #hud,body:has(#result:not([hidden])) #touch{disp
 .tm-adlift #result .tk-btns .link{padding:6px 2px 2px 20px}
 .tm-adlift #result #tmSupport{margin-top:8px!important}
 .tm-adlift #result #tmHome,.tm-adlift #result #tmFollow{margin-top:4px!important}
+.tm-adlift #result .tk-btns .go2.xsq{padding:0}

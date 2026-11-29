@@ -72,6 +72,7 @@ function applyLang() {
   document.documentElement.lang = lang
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t(el.dataset.t) })
   $('langBtn').textContent = lang === 'ja' ? 'English' : '日本語'
+  $('rMenu').setAttribute('aria-label', lang === 'ja' ? 'タイトルへ' : 'Title'); $('rShare').setAttribute('aria-label', lang === 'ja' ? 'Xでポスト' : 'Post on X')
   $('muteBtn').textContent = Snd.muted ? t('sound_off') : t('sound_on')
   $('hardBtn').textContent = G && G.hard ? t('hard_on') : t('hard_off')
   $('keysMini').innerHTML = t('keys')
