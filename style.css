@@ -233,6 +233,7 @@ body:has(#result:not([hidden])) #hud,body:has(#result:not([hidden])) #touch{disp
 .tm-adlift #result .tk-btns .go2.xsq{padding:0}
 /* 2026-12-06 広告点検: 「作者をフォロー」は後から足されて広告の後ろに並び、広告に近すぎて止めていた。並びを決める。
    背の低い画面は、広告の分だけ結果を詰める（結果は position:fixed の中でスクロールするので、はみ出すと広告は出ない） */
+#result .panel.tablet{max-height:none;overflow:visible}  /* 結果の画面が自分でスクロールする。パネルが高さで切ると、X の中で広告が切れて出なかった */
 #result .tk-btns #tmLinks{order:1}
 #result .tk-btns #tmFollow{order:2}
 #result .tk-btns #tmAd{order:3}
