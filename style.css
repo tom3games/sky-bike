@@ -238,7 +238,7 @@ body:has(#result:not([hidden])) #hud,body:has(#result:not([hidden])) #touch{disp
 #result .tk-btns #tmFollow{order:2}
 #result .tk-btns #tmAd{order:3}
 @media (max-height:720px){
-#result{padding-top:max(16px,env(safe-area-inset-top))}
+#result{padding-top:max(16px,env(safe-area-inset-top));padding-bottom:calc(10px + var(--bot))}
 #result .tk-title{font-size:44px;margin:4px 0 8px}
 #result .tk-row{margin:0 0 2px;padding:2px 0 2px 16px}
 #result .tk-row b{font-size:22px}
